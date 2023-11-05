@@ -1,20 +1,34 @@
 Nauczyciel ma do dostępu następujących funkcji:
- - [Oceny](#oceny)
- - [Frekwencja](#frekwencja)
- - [Plan lekcji](#plan-lekcji)
- - [Zadania](#zadania)
+
+- [Oceny](#oceny)
+- [Frekwencja](#frekwencja)
+- [Plan lekcji](#plan-lekcji)
+- [Zadania](#zadania)
 
 Z czego poniższe są tylko dostępne dla administratorów:
-  - [Użytkownicy](#użytkownicy)
+
+- [Użytkownicy](#użytkownicy)
     - [Uczniowie](#uczniowie)
     - [Nauczyciele](#nauczyciele)
-  - [Lekcje](#lekcje)
+- [Lekcje](#lekcje)
     - [Przedmioty](#przedmioty)
     - [Zajęcia](#zajęcia)
-  - [Klasy](#klasy)
-  - [Ogłoszenia](#ogłoszenia)
+- [Klasy](#klasy)
+- [Ogłoszenia](#ogłoszenia)
 
 ## Oceny
+
+W panelu ocen nauczyciel może wystawiać, edytować oceny oraz dodawać nowe "kolumny" ocen.
+Kolumny ocen pozwalają na ergonomiczne wystawianie ocen.
+Przy kliknięciu klawisza `Enter` nauczyciel przechodzi do
+następnego ucznia w klasie, a przy kliknięciu `Esc` do wyjścia z trybu edycji.
+
+#### Przykład dodawania nowej kolumny ocen
+![Przykład dodawania nowej kolumny ocen](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/grades_col.gif)
+
+#### Przykład dodawania ocen
+Przykład dodawania ocen z wykorzystaniem klawisza `Enter` wraz z dodaniem opisu oceny.
+![Przykład dodawania nowej kolumny ocen](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/grades.gif)
 
 ## Frekwencja
 
