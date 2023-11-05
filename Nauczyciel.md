@@ -93,5 +93,4 @@ Panel "Ogłoszenia" umożliwia zarządzanie komunikacją wewnątrz szkoły poprz
 Dostępne funkcje:
  - przeglądanie ogłoszeń
  - dodawanie ogłoszeń
- - edytowanie ogłoszeń
  - usuwanie ogłoszeń
