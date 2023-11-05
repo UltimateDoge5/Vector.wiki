@@ -84,8 +84,7 @@ Centralne miejsce do zarządzania klasami i ich wychowawcami w systemie dziennik
 Dostępne funkcje:
  - przeglądanie klas i ich wychowawców
  - dodawanie klas wraz z wychowawcą
- - edytowanie klas i jego wychowawcy
- - usuwanie klas
+ - edytowanie wychowawców w klasach
 
 ## Ogłoszenia
 Panel "Ogłoszenia" umożliwia zarządzanie komunikacją wewnątrz szkoły poprzez publikowanie ogłoszeń i informacji. Ogłoszenia mogą być kierowane do konkretnych klas lub nauczycieli, co pozwala na efektywne przekazywanie istotnych wiadomości.
