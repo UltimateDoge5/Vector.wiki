@@ -49,6 +49,16 @@ Przykład dodawania ocen z wykorzystaniem klawisza `Enter` wraz z dodaniem opisu
 
 ## Frekwencja
 
+Panel frekwencji używa naszej specjalnej tabeli planu lekcji.
+By rozpocząć edycję frekwencji, wystarczy kliknąć odpowiednią komórkę w tabeli.
+Zmianę wyświetlanego tygodnia można uzyskać, klikając na przyciski `Poprzedni tydzień` i `Następny tydzień`.
+
+Następnie, wysunie się panel edycji frekwencji, który pozwala na edycję frekwencji wcześniej wybranej lekcji.
+Zmian nie trzeba zapisywać od razu, po zakończeniu edycji wszystkich frekwencji w kilku lekcjach można zapisać zmiany
+jednym kliknięciem, klikając przycisk `Zapisz zmiany` w prawym dolnym rogu na dolnym pasku.
+
+Wyjście z trybu edycji można uzyskać, klikając **ikonę w lewym górnym rogu** lub wciskając klawisz `Esc`.
+![Przykład edycji frekwencji](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/presence.gif)
 
 ## Plan lekcji
 
