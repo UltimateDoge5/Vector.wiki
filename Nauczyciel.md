@@ -148,6 +148,8 @@ Dostępne funkcje:
 - edytowanie uczniów
 - usuwanie uczniów
 
+![Panel Uczniowie](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/uczniowie.png)
+
 ### Nauczyciele
 
 Panel "Nauczyciele" jest obszarem do zarządzania informacjami o nauczycielach w systemie. Umożliwia śledzenie danych
@@ -158,7 +160,9 @@ Dostępne funkcje:
 - przeglądanie nauczycieli
 - dodawanie nauczycieli
 - edytowanie nauczycieli
-- Usuwanie nauczycieli
+- usuwanie nauczycieli
+
+![Panel Nauczyciele](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/nauczyciele.png)
 
 ## Lekcje
 
@@ -169,31 +173,35 @@ Centralny obszar zarządzania przedmiotami i zajęciami klas w dzienniku.
 Panel "Przedmioty" służy do zarządzania definicjami przedmiotów, które są uczone w szkole.
 
 Dostępne funkcje:
-
+- przeglądanie przedmiotów
 - dodawanie przedmiotów
 - edytowanie przedmiotów
 - usuwanie przedmiotów
+
+![Panel Przedmioty](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/przedmioty.png)
 
 ### Zajęcia
 
 Panel "Zajęcia" umożliwia zarządzanie konkretnymi przedmiotami w klasach oraz nauczycielami prowadzącymi te zajęcia.
 
 Dostępne funkcje:
-
 - przeglądanie zajęć w klasach
 - dodawanie zajęć
 - edytowanie zajęć
 - usuwanie zajęć
+
+![Panel Zajęcia](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/zajecia.png)
 
 ## Klasy
 
 Centralne miejsce do zarządzania klasami i ich wychowawcami w systemie dziennika elektronicznego.
 
 Dostępne funkcje:
-
 - przeglądanie klas i ich wychowawców
 - dodawanie klas wraz z wychowawcą
 - edytowanie wychowawców w klasach
+
+![Panel Klasy](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/klasy.png)
 
 ## Ogłoszenia
 
@@ -202,7 +210,8 @@ Ogłoszenia mogą być kierowane do konkretnych klas lub nauczycieli, co pozwala
 wiadomości.
 
 Dostępne funkcje:
-
 - przeglądanie ogłoszeń
 - dodawanie ogłoszeń
 - usuwanie ogłoszeń
+
+![Panel Ogłoszenia](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/ogloszenia.png)
