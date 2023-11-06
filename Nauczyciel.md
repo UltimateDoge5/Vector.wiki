@@ -51,7 +51,7 @@ Przykład dodawania ocen z wykorzystaniem klawisza `Enter` wraz z dodaniem opisu
 
 Panel frekwencji używa naszej specjalnej tabeli planu lekcji.
 By rozpocząć edycję frekwencji, wystarczy kliknąć odpowiednią komórkę w tabeli.
-Zmianę wyświetlanego tygodnia można uzyskać, klikając na przyciski `Poprzedni tydzień` i `Następny tydzień`.
+Zmianę wyświetlanego tygodnia można uzyskać, używając przycisków `Poprzedni tydzień` i `Następny tydzień`.
 
 Następnie, wysunie się panel edycji frekwencji, który pozwala na edycję frekwencji wcześniej wybranej lekcji.
 Zmian nie trzeba zapisywać od razu, po zakończeniu edycji wszystkich frekwencji w kilku lekcjach można zapisać zmiany
@@ -62,7 +62,74 @@ Wyjście z trybu edycji można uzyskać, klikając **ikonę w lewym górnym rogu
 
 ## Plan lekcji
 
+Panel planu lekcji używa naszej specjalnej tabeli lekcji.
+Wszelkie zastępstwa są automatycznie wyświetlane w tabeli.
+Zmianę wyświetlanego tygodnia można uzyskać, używając przycisków `Poprzedni tydzień` i `Następny tydzień`.
+
+Lekcje odwołane są wyświetlane jako wyszarzone, przekreślone komórki.
+Wszelkie zastępstwa czy inne zmiany można rozpoznać po ikonie w prawym górnym rogu komórki.
+
+#### Przykładowy plan nauczyciela z odwołaną lekcją.
+
+![Plan lekcji nauczyciela z odwołaną lekcją](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/teacherSchedule.gif)
+
 ## Zadania
+
+System zadań składa się z kilku paneli, które pozwalają na zarządzanie zadaniami w dzienniku elektronicznym.
+
+#### Dozwolone typy plików
+Typy plików, które można przesyłać w zadaniach
+- wszelkie pliki tekstowe
+- wszelkie pliki obrazów
+- wszelkie pliki wideo
+- .docx
+- .pdf
+- .pptx
+- .xlsx
+
+Jakikolwiek inny typ pliku zostanie odrzucony przez system.
+
+### Lista zadań
+
+Lista zadań wyświetla wszystkie zadania dla wybranej klasy oraz umożliwia dodawanie nowych zadań.
+
+By przejść do widoku zadania, wystarczy kliknąć zadanie w tabeli.
+Pasek postępu w prawym dolnym rogu zadania pokazuje, ile uczniów z danej klasy wysłało już zadanie.
+
+#### Przykładowy widok panelu zadań
+
+![Przykładowy widok panelu zadań](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/teacherAssignments.png)
+
+#### Dodawania nowego zadania
+
+Zadania można dodawać, klikając przycisk `Dodaj zadanie` w prawym górnym rogu panelu.
+![Dodawanie nowego zadania](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/assignmentAddition.gif)
+
+### Widok zadania
+
+Widok pojedyńczego zadania zawiera tabele wraz z odpowiedziami uczniów.
+Pozwala on również na edycje oraz ewentualne usunięcie zadania.
+
+#### Przykładowy widok zadania z odpowiedzią ucznia
+
+![Przykładowy widok zadania z odpowiedzią ucznia](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/submissionList.png)
+
+#### Przykład edycji zadania
+
+![Przykład edycji zadania](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/assignmentEdit.gif)
+
+### Widok odpowiedzi ucznia
+
+W widok odpowiedzi ucznia można przejść, klikając na ucznia w tabeli odpowiedzi.
+Po prawej stronie znajduje się informacja o tym, czy zadanie zostało już "ocenione" przez nauczyciela.
+Jest to jedynie informacja ułatwiająca pracę nauczyciela, by ułatwić mu śledzenie, które zadania zostały już sprawdzone.
+
+#### Przykładowy widok odpowiedzi ucznia
+
+Załączony plik można pobrać, klikając na przycisk `Pobierz`.
+Jeżeli plik jest obrazem, zostanie on wyświetlony nad przyciskiem zamiast nazwy pliku.
+
+![Przykładowy widok odpowiedzi ucznia](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/submissionTeacherView.png)
 
 ## Użytkownicy
 
