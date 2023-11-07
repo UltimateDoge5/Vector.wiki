@@ -16,7 +16,7 @@ Z czego poniższe są tylko dostępne dla administratorów:
 - [Klasy](#klasy)
 - [Ogłoszenia](#ogłoszenia)
 
-# Widżet wyboru klasy
+## Widżet wyboru klasy
 
 W niektórych miejscach aplikacji wymagany jest, wybór jakiejś klasy.
 Klasę można wybrać z widżetu wyboru klasy, który znajduje się w lewym górnym rogu aplikacji.
@@ -77,7 +77,7 @@ Wszelkie zastępstwa czy inne zmiany można rozpoznać po ikonie w prawym górny
 
 System zadań składa się z kilku paneli, które pozwalają na zarządzanie zadaniami w dzienniku elektronicznym.
 
-#### Dozwolone typy plików
+### Dozwolone typy plików
 Typy plików, które można przesyłać w zadaniach
 - wszelkie pliki tekstowe
 - wszelkie pliki obrazów
