@@ -18,7 +18,7 @@ Z czego poniższe są tylko dostępne dla administratorów:
 
 ## Widżet wyboru klasy
 
-W niektórych miejscach aplikacji wymagany jest, wybór jakiejś klasy.
+W niektórych miejscach aplikacji wymagany jest, wybór którejkolwiek klasy.
 Klasę można wybrać z widżetu wyboru klasy, który znajduje się w lewym górnym rogu aplikacji.
 ![Widżet wyboru klasy](https://pub-7f4c72b1647f462ea427b9352e80792b.r2.dev/classWidget.gif)
 
