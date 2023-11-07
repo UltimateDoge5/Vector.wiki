@@ -1,4 +1,4 @@
-Uczeń ma do dostępu następujących funkcji:
+Uczeń ma dostęp do następujących funkcji:
 
 - [Oceny](#oceny)
 - [Frekwencja](#frekwencja)
