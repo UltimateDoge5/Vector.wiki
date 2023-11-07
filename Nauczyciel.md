@@ -184,7 +184,7 @@ Dostępne funkcje:
 
 Panel "Zajęcia" umożliwia zarządzanie konkretnymi przedmiotami w klasach oraz nauczycielami prowadzącymi te zajęcia.
 
-Nauczyciel, który ma zajęcia w danej klasie może dodawać oceny w tej klasie.
+Nauczyciel, który ma zajęcia w danej klasie może dodawać oceny w niej.
 
 Dostępne funkcje:
 - przeglądanie zajęć w klasach
