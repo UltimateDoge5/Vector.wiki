@@ -78,7 +78,9 @@ Wszelkie zastępstwa czy inne zmiany można rozpoznać po ikonie w prawym górny
 System zadań składa się z kilku paneli, które pozwalają na zarządzanie zadaniami w dzienniku elektronicznym.
 
 ### Dozwolone typy plików
+
 Typy plików, które można przesyłać w zadaniach
+
 - wszelkie pliki tekstowe
 - wszelkie pliki obrazów
 - wszelkie pliki wideo
@@ -173,6 +175,7 @@ Centralny obszar zarządzania przedmiotami i zajęciami klas w dzienniku.
 Panel "Przedmioty" służy do zarządzania definicjami przedmiotów, które są uczone w szkole.
 
 Dostępne funkcje:
+
 - przeglądanie przedmiotów
 - dodawanie przedmiotów
 - edytowanie przedmiotów
@@ -184,9 +187,11 @@ Dostępne funkcje:
 
 Panel "Zajęcia" umożliwia zarządzanie konkretnymi przedmiotami w klasach oraz nauczycielami prowadzącymi te zajęcia.
 
-Nauczyciel, który ma zajęcia w danej klasie może dodawać oceny w niej.
+By nauczyciel mógł wpisywać oceny z danego przedmiotu, danej klasie musi on zostać "zgrupowany"
+poprzez dodanie odpowiedniego zajęcia.
 
 Dostępne funkcje:
+
 - przeglądanie zajęć w klasach
 - dodawanie zajęć
 - edytowanie zajęć
@@ -199,6 +204,7 @@ Dostępne funkcje:
 Centralne miejsce do zarządzania klasami i ich wychowawcami w systemie dziennika elektronicznego.
 
 Dostępne funkcje:
+
 - przeglądanie klas i ich wychowawców
 - dodawanie klas wraz z wychowawcą
 - edytowanie wychowawców w klasach
@@ -212,6 +218,7 @@ Ogłoszenia mogą być kierowane do konkretnych klas lub nauczycieli, co pozwala
 wiadomości.
 
 Dostępne funkcje:
+
 - przeglądanie ogłoszeń
 - dodawanie ogłoszeń
 - usuwanie ogłoszeń
