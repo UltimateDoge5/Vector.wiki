@@ -1,0 +1,2 @@
+Dane z wygenerowanymi kontami ucznia i nauczyciela zostały przesłane w formularzu zgłoszeniowym, w polu z adresem url do aplikacji.  
+W razie problemów prosimy napisać o dane logowania na adres mailowy `contact@pkozak.org`.
